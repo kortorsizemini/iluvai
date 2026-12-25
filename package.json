@@ -1,0 +1,10 @@
+{
+  "name": "ai-chat-scraper",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node run.mjs --site=all",
+    "smoke": "node run.mjs --site=all --max-pages=2"
+  }
+}

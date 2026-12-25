@@ -1,0 +1,65 @@
+{
+  "code": 0,
+  "message": "ok",
+  "data": {
+    "default": "recommend",
+    "tab_list": [
+      {
+        "tab_id": "recommend",
+        "tab_name": "แนะนำ"
+      },
+      {
+        "tab_id": "hottest",
+        "tab_name": "ยอดนิยม"
+      },
+      {
+        "tab_id": "trending",
+        "tab_name": "กำลังมาแรง"
+      },
+      {
+        "tab_id": "latest",
+        "tab_name": "ล่าสุด"
+      },
+      {
+        "tab_id": "bl",
+        "tab_name": "BL"
+      },
+      {
+        "tab_id": "gl",
+        "tab_name": "GL"
+      },
+      {
+        "tab_id": "engineer",
+        "tab_name": "วิศวะ"
+      },
+      {
+        "tab_id": "enemies",
+        "tab_name": "คู่กัด"
+      },
+      {
+        "tab_id": "romance",
+        "tab_name": "โรแมนติก"
+      },
+      {
+        "tab_id": "school",
+        "tab_name": "โรงเรียน"
+      },
+      {
+        "tab_id": "fantasy",
+        "tab_name": "แฟนตาซี"
+      },
+      {
+        "tab_id": "daily",
+        "tab_name": "ชีวิตประจำวัน"
+      },
+      {
+        "tab_id": "drama",
+        "tab_name": "ดราม่า"
+      },
+      {
+        "tab_id": "period",
+        "tab_name": "ย้อนยุค"
+      }
+    ]
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "success": true,
+  "data": [
+    {
+      "campaignId": "8jvYKnayak80wDHT274O",
+      "campaignTitle": "christmas2026",
+      "gaEventName": "christmas2026",
+      "localStorageKey": null,
+      "type": "popup_entry",
+      "imageUrl": "https://storage.googleapis.com/khuiai.appspot.com/marketing-assets/temp-1798215728627/popup_entry/1798215748847.png",
+      "linkTo": "https://docs.khuiai.com/santa-fest",
+      "clickAction": "link"
+    },
+    {
+      "campaignId": "8jvYKnayak80wDHT274O",
+      "campaignTitle": "christmas2026",
+      "gaEventName": "christmas2026",
+      "localStorageKey": null,
+      "type": "banner_top_left",
+      "imageUrl": "https://storage.googleapis.com/khuiai.appspot.com/marketing-assets/temp-1798215728627/banner_top_left/1798215760534.png",
+      "linkTo": "https://docs.khuiai.com/santa-fest",
+      "clickAction": "link"
+    },
+    {
+      "campaignId": "8jvYKnayak80wDHT274O",
+      "campaignTitle": "christmas2026",
+      "gaEventName": "christmas2026",
+      "localStorageKey": null,
+      "type": "banner_mobile_top",
+      "imageUrl": "https://storage.googleapis.com/khuiai.appspot.com/marketing-assets/temp-1798215728627/banner_mobile_top/1798215766647.png",
+      "linkTo": "https://docs.khuiai.com/santa-fest",
+      "clickAction": "link"
+    },
+    {
+      "campaignId": "8jvYKnayak80wDHT274O",
+      "campaignTitle": "christmas2026",
+      "gaEventName": "christmas2026",
+      "localStorageKey": null,
+      "type": "popup_mobile_entry",
+      "imageUrl": "https://storage.googleapis.com/khuiai.appspot.com/marketing-assets/temp-1798215728627/popup_mobile_entry/1798215798232.png",
+      "linkTo": "https://docs.khuiai.com/santa-fest",
+      "clickAction": "link"
+    },
+    {
+      "campaignId": "79GAL1MVpgFUa4DOHLAd",
+      "campaignTitle": "EOY Mission Announcement",
+      "gaEventName": "/missioneoy_anouncement",
+      "localStorageKey": null,
+      "type": "popup_entry",
+      "imageUrl": "https://storage.googleapis.com/khuiai.appspot.com/marketing-assets/temp-1798135841217/popup_entry/1798135844106.png",
+      "linkTo": "https://www.khuiai.com/th/eoy-missions",
+      "clickAction": "link"
+    },
+    {
+      "campaignId": "79GAL1MVpgFUa4DOHLAd",
+      "campaignTitle": "EOY Mission Announcement",
+      "gaEventName": "/missioneoy_anouncement",
+      "localStorageKey": null,
+      "type": "popup_mobile_entry",
+      "imageUrl": "https://storage.googleapis.com/khuiai.appspot.com/marketing-assets/temp-1798135841217/popup_mobile_entry/1798135847502.png",
+      "linkTo": "https://www.khuiai.com/th/eoy-missions",
+      "clickAction": "link"
+    },
+    {
+      "campaignId": "7LPLemxL5YH7YWgDNkQK",
+      "campaignTitle": "Wrapped2026_banner",
+      "gaEventName": "/wrapped2026_banner",
+      "localStorageKey": null,
+      "type": "banner_top_left",
+      "imageUrl": "https://storage.googleapis.com/khuiai.appspot.com/marketing-assets/7LPLemxL5YH7YWgDNkQK/banner_top_left/1797850424229.png",
+      "linkTo": "https://www.khuiai.com/th/newyear-wrapup2026",
+      "clickAction": "link"
+    },
+    {
+      "campaignId": "7LPLemxL5YH7YWgDNkQK",
+      "campaignTitle": "Wrapped2026_banner",
+      "gaEventName": "/wrapped2026_banner",
+      "localStorageKey": null,
+      "type": "banner_mobile_top",
+      "imageUrl": "https://storage.googleapis.com/khuiai.appspot.com/marketing-assets/7LPLemxL5YH7YWgDNkQK/banner_mobile_top/1797850426149.png",
+      "linkTo": "https://www.khuiai.com/th/newyear-wrapup2026",
+      "clickAction": "link"
+    }
+  ]
+}

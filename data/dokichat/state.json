@@ -1,0 +1,23 @@
+{
+  "completedTabs": [
+    "latest",
+    "recommend",
+    "hottest",
+    "trending",
+    "bl",
+    "gl",
+    "engineer",
+    "enemies",
+    "romance",
+    "school",
+    "fantasy",
+    "daily",
+    "drama",
+    "period"
+  ],
+  "currentTab": "period",
+  "currentPage": 1,
+  "pagesFetched": 1749,
+  "completed": true,
+  "updatedAt": "2026-12-25T17:31:15.474Z"
+}

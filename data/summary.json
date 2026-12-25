@@ -1,0 +1,44 @@
+{
+  "updatedAt": "2026-12-25T17:31:15.475Z",
+  "options": {
+    "site": "all",
+    "maxPages": 0,
+    "allLanguages": false,
+    "includeCreators": false,
+    "enrich": false,
+    "concurrencyKhuiai": 4,
+    "delayRubii": 150,
+    "delayDokichat": 450,
+    "reset": false
+  },
+  "results": {
+    "khuiai": {
+      "ok": false,
+      "error": "Rate limited on khuiai:characters:p608 (HTTP 429, code=n/a)"
+    },
+    "rubii": {
+      "ok": true,
+      "site": "rubii",
+      "file": "d:\\Test\\ai-chat-scraper\\data\\rubii\\moments.jsonl",
+      "total": 13595,
+      "newThisRun": 13555,
+      "pagesFetched": 680,
+      "completed": true,
+      "enrichStats": null,
+      "elapsedMs": 172781
+    },
+    "dokichat": {
+      "ok": true,
+      "site": "dokichat",
+      "file": "d:\\Test\\ai-chat-scraper\\data\\dokichat\\roles.jsonl",
+      "total": 29599,
+      "newThisRun": 29559,
+      "pagesFetched": 1749,
+      "completedTabs": 14,
+      "totalTabs": 14,
+      "completed": true,
+      "enrichStats": null,
+      "elapsedMs": 3476414
+    }
+  }
+}

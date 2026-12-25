@@ -1,0 +1,8 @@
+# Raw large JSONL datasets (stored compressed in data_packed/*.jsonl.gz)
+data/**/*.jsonl
+
+# Temp & system files
+*.tmp
+node_modules/
+.DS_Store
+Thumbs.db

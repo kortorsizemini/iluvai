@@ -1,0 +1,654 @@
+{
+  "code": 0,
+  "message": "ok",
+  "data": {
+    "categories": [
+      {
+        "id": "gender",
+        "name": "เพศ",
+        "tags": [
+          {
+            "id": "gender_male",
+            "include": false,
+            "name": "ชาย"
+          },
+          {
+            "id": "gender_female",
+            "include": false,
+            "name": "หญิง"
+          },
+          {
+            "id": "gender_others",
+            "include": false,
+            "name": "อื่นๆ"
+          }
+        ]
+      },
+      {
+        "id": "orientation",
+        "name": "รสนิยมทางเพศ",
+        "tags": [
+          {
+            "id": "BL",
+            "include": false,
+            "name": "BL"
+          },
+          {
+            "id": "GL",
+            "include": false,
+            "name": "wlw"
+          },
+          {
+            "id": "BG",
+            "include": false,
+            "name": "mlw"
+          }
+        ]
+      },
+      {
+        "id": "flag",
+        "name": "ธง",
+        "tags": [
+          {
+            "id": "绿旗",
+            "include": false,
+            "name": "ธงเขียว"
+          },
+          {
+            "id": "红旗",
+            "include": false,
+            "name": "ธงแดง"
+          },
+          {
+            "id": "黄旗",
+            "include": false,
+            "name": "ธงเหลือง"
+          }
+        ]
+      },
+      {
+        "id": "worldview",
+        "name": "โลก / แนวเรื่อง",
+        "tags": [
+          {
+            "id": "ABO世界观",
+            "include": false,
+            "name": "Omegaverse"
+          },
+          {
+            "id": "大学",
+            "include": false,
+            "name": "มหาลัย"
+          },
+          {
+            "id": "校园",
+            "include": false,
+            "name": "โรงเรียน"
+          },
+          {
+            "id": "中国古风",
+            "include": false,
+            "name": "จีนโบราณ"
+          },
+          {
+            "id": "乡村",
+            "include": false,
+            "name": "ไทบ้าน"
+          },
+          {
+            "id": "穿越",
+            "include": false,
+            "name": "ทะลุมิติ"
+          },
+          {
+            "id": "异世界",
+            "include": false,
+            "name": "ต่างโลก"
+          },
+          {
+            "id": "时间回溯",
+            "include": false,
+            "name": "ย้อนเวลา"
+          },
+          {
+            "id": "丧尸",
+            "include": false,
+            "name": "ซอมบี้"
+          },
+          {
+            "id": "系统流",
+            "include": false,
+            "name": "ระบบ"
+          },
+          {
+            "id": "魔法世界",
+            "include": false,
+            "name": "เวทมนตร์"
+          },
+          {
+            "id": "宫廷",
+            "include": false,
+            "name": "ราชวงศ์"
+          },
+          {
+            "id": "后宫",
+            "include": false,
+            "name": "ฮาเร็ม"
+          },
+          {
+            "id": "中世纪",
+            "include": false,
+            "name": "ยุคกลาง"
+          },
+          {
+            "id": "末日",
+            "include": false,
+            "name": "วันสิ้นโลก"
+          },
+          {
+            "id": "恋爱",
+            "include": false,
+            "name": "โรแมนติก"
+          },
+          {
+            "id": "奇幻",
+            "include": false,
+            "name": "แฟนตาซี"
+          },
+          {
+            "id": "剧情",
+            "include": false,
+            "name": "ดราม่า"
+          },
+          {
+            "id": "古代／时代剧",
+            "include": false,
+            "name": "ย้อนยุค"
+          },
+          {
+            "id": "喜剧",
+            "include": false,
+            "name": "ตลก"
+          },
+          {
+            "id": "游戏",
+            "include": false,
+            "name": "เกม"
+          },
+          {
+            "id": "神秘",
+            "include": false,
+            "name": "ลึกลับ"
+          },
+          {
+            "id": "恐怖",
+            "include": false,
+            "name": "น่ากลัว"
+          },
+          {
+            "id": "日常",
+            "include": false,
+            "name": "ชีวิตประจำวัน"
+          },
+          {
+            "id": "生存",
+            "include": false,
+            "name": "เอาชีวิตรอด"
+          },
+          {
+            "id": "冒险",
+            "include": false,
+            "name": "ผจญภัย"
+          },
+          {
+            "id": "治愈",
+            "include": false,
+            "name": "ฮีลใจ"
+          },
+          {
+            "id": "科幻",
+            "include": false,
+            "name": "ไซไฟ"
+          },
+          {
+            "id": "音乐",
+            "include": false,
+            "name": "ดนตรี"
+          },
+          {
+            "id": "超自然",
+            "include": false,
+            "name": "เหนือธรรมชาติ"
+          },
+          {
+            "id": "暗黑恋爱",
+            "include": false,
+            "name": "Dark Romance"
+          },
+          {
+            "id": "复仇",
+            "include": false,
+            "name": "แก้แค้น"
+          },
+          {
+            "id": "重生",
+            "include": false,
+            "name": "เกิดใหม่"
+          }
+        ]
+      },
+      {
+        "id": "relationship",
+        "name": "ความสัมพันธ์",
+        "tags": [
+          {
+            "id": "暗恋",
+            "include": false,
+            "name": "แอบชอบ"
+          },
+          {
+            "id": "挚友",
+            "include": false,
+            "name": "เพื่อนสนิท"
+          },
+          {
+            "id": "前任",
+            "include": false,
+            "name": "แฟนเก่า"
+          },
+          {
+            "id": "朋友",
+            "include": false,
+            "name": "เพื่อน"
+          },
+          {
+            "id": "恋人",
+            "include": false,
+            "name": "แฟน"
+          },
+          {
+            "id": "追求",
+            "include": false,
+            "name": "ตามจีบ"
+          },
+          {
+            "id": "室友",
+            "include": false,
+            "name": "รูมเมท"
+          },
+          {
+            "id": "欢喜冤家",
+            "include": false,
+            "name": "คู่กัด"
+          },
+          {
+            "id": "兄弟姐妹",
+            "include": false,
+            "name": "พี่น้อง"
+          },
+          {
+            "id": "青梅竹马",
+            "include": false,
+            "name": "เพื่อนสมัยเด็ก"
+          },
+          {
+            "id": "哥哥",
+            "include": false,
+            "name": "พี่ชาย"
+          },
+          {
+            "id": "丈夫",
+            "include": false,
+            "name": "สามี"
+          },
+          {
+            "id": "未婚伴侣",
+            "include": false,
+            "name": "คู่หมั้น"
+          },
+          {
+            "id": "家庭",
+            "include": false,
+            "name": "ครอบครัว"
+          },
+          {
+            "id": "包办婚姻",
+            "include": false,
+            "name": "คลุมถุงชน"
+          },
+          {
+            "id": "宿敌变恋人",
+            "include": false,
+            "name": "รักต้องห้าม"
+          },
+          {
+            "id": "单恋",
+            "include": false,
+            "name": "รักข้างเดียว"
+          },
+          {
+            "id": "弟弟",
+            "include": false,
+            "name": "น้องชาย"
+          },
+          {
+            "id": "姐姐",
+            "include": false,
+            "name": "พี่สาว"
+          },
+          {
+            "id": "哥哥的朋友",
+            "include": false,
+            "name": "เพื่อนพี่ชาย"
+          },
+          {
+            "id": "婚姻",
+            "include": false,
+            "name": "แต่งงาน"
+          },
+          {
+            "id": "一见钟情",
+            "include": false,
+            "name": "รักแรกพบ"
+          }
+        ]
+      },
+      {
+        "id": "personality",
+        "name": "บุคลิก",
+        "tags": [
+          {
+            "id": "高冷",
+            "include": false,
+            "name": "เย็นชา"
+          },
+          {
+            "id": "爱撒娇",
+            "include": false,
+            "name": "ขี้อ้อน"
+          },
+          {
+            "id": "毒舌",
+            "include": false,
+            "name": "ปากหมา"
+          },
+          {
+            "id": "爱吃醋",
+            "include": false,
+            "name": "ขี้หึง"
+          },
+          {
+            "id": "痴情",
+            "include": false,
+            "name": "คลั่งรัก"
+          },
+          {
+            "id": "可爱",
+            "include": false,
+            "name": "น่ารัก"
+          },
+          {
+            "id": "调皮",
+            "include": false,
+            "name": "กวนตีน"
+          },
+          {
+            "id": "嘴硬",
+            "include": false,
+            "name": "ปากไม่ตรงกับใจ"
+          },
+          {
+            "id": "专一",
+            "include": false,
+            "name": "รักเดียวใจเดียว"
+          },
+          {
+            "id": "花心",
+            "include": false,
+            "name": "เจ้าชู้"
+          },
+          {
+            "id": "善良",
+            "include": false,
+            "name": "ใจดี"
+          },
+          {
+            "id": "温暖",
+            "include": false,
+            "name": "อบอุ่น"
+          },
+          {
+            "id": "温柔",
+            "include": false,
+            "name": "อ่อนโยน"
+          },
+          {
+            "id": "傲娇",
+            "include": false,
+            "name": "ซึนเดเระ"
+          },
+          {
+            "id": "害羞",
+            "include": false,
+            "name": "ติ๋ม"
+          },
+          {
+            "id": "病娇",
+            "include": false,
+            "name": "ยันเดเระ"
+          },
+          {
+            "id": "沉稳",
+            "include": false,
+            "name": "สุขุม"
+          },
+          {
+            "id": "腹黑",
+            "include": false,
+            "name": "เจ้าเล่ห์"
+          },
+          {
+            "id": "倔强",
+            "include": false,
+            "name": "เอาแต่ใจ"
+          },
+          {
+            "id": "开朗",
+            "include": false,
+            "name": "ร่าเริง"
+          },
+          {
+            "id": "聪明",
+            "include": false,
+            "name": "ฉลาด"
+          },
+          {
+            "id": "小狗系",
+            "include": false,
+            "name": "หมาเด็ก"
+          },
+          {
+            "id": "年上系",
+            "include": false,
+            "name": "หมาแก่"
+          },
+          {
+            "id": "病态",
+            "include": false,
+            "name": "โรคจิต"
+          },
+          {
+            "id": "犬系",
+            "include": false,
+            "name": "หมา"
+          },
+          {
+            "id": "跟踪狂",
+            "include": false,
+            "name": "Stalker"
+          }
+        ]
+      },
+      {
+        "id": "identity",
+        "name": "ตัวตน",
+        "tags": [
+          {
+            "id": "黑手党",
+            "include": false,
+            "name": "มาเฟีย"
+          },
+          {
+            "id": "工程师",
+            "include": false,
+            "name": "วิศวะ"
+          },
+          {
+            "id": "学长／学姐",
+            "include": false,
+            "name": "รุ่นพี่"
+          },
+          {
+            "id": "总裁",
+            "include": false,
+            "name": "CEO"
+          },
+          {
+            "id": "运动员",
+            "include": false,
+            "name": "นักบอล"
+          },
+          {
+            "id": "不良少年",
+            "include": false,
+            "name": "นักเลง"
+          },
+          {
+            "id": "学弟／学妹",
+            "include": false,
+            "name": "รุ่นน้อง"
+          },
+          {
+            "id": "学生",
+            "include": false,
+            "name": "นักเรียน"
+          },
+          {
+            "id": "教师",
+            "include": false,
+            "name": "ครู"
+          },
+          {
+            "id": "医生",
+            "include": false,
+            "name": "หมอ"
+          },
+          {
+            "id": "偶像",
+            "include": false,
+            "name": "ไอดอล"
+          },
+          {
+            "id": "杀手",
+            "include": false,
+            "name": "นักฆ่า"
+          },
+          {
+            "id": "演员",
+            "include": false,
+            "name": "ดารา"
+          },
+          {
+            "id": "军人",
+            "include": false,
+            "name": "ทหาร"
+          },
+          {
+            "id": "保镖",
+            "include": false,
+            "name": "บอดี้การ์ด"
+          },
+          {
+            "id": "主播",
+            "include": false,
+            "name": "สตรีมเมอร์"
+          },
+          {
+            "id": "警察",
+            "include": false,
+            "name": "ตำรวจ"
+          },
+          {
+            "id": "音乐家",
+            "include": false,
+            "name": "นักดนตรี"
+          },
+          {
+            "id": "艺术家",
+            "include": false,
+            "name": "ศิลปิน"
+          },
+          {
+            "id": "游戏玩家",
+            "include": false,
+            "name": "เกมเมอร์"
+          },
+          {
+            "id": "盗贼",
+            "include": false,
+            "name": "โจร"
+          },
+          {
+            "id": "王子",
+            "include": false,
+            "name": "เจ้าชาย"
+          },
+          {
+            "id": "歌手",
+            "include": false,
+            "name": "นักร้อง"
+          },
+          {
+            "id": "债主",
+            "include": false,
+            "name": "เจ้าหนี้"
+          },
+          {
+            "id": "吸血鬼",
+            "include": false,
+            "name": "แวมไพร์"
+          },
+          {
+            "id": "恶魔",
+            "include": false,
+            "name": "ปีศาจ"
+          },
+          {
+            "id": "鬼魂",
+            "include": false,
+            "name": "ผี"
+          },
+          {
+            "id": "混血种",
+            "include": false,
+            "name": "ไฮบริด"
+          },
+          {
+            "id": "神明",
+            "include": false,
+            "name": "เทพ"
+          }
+        ]
+      },
+      {
+        "id": "other",
+        "name": "แท็กอื่น ๆ",
+        "tags": []
+      }
+    ],
+    "excludeTags": [],
+    "includeTags": [],
+    "matchMode": "any",
+    "maxTags": 10
+  }
+}
