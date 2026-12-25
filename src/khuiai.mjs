@@ -9,6 +9,7 @@ import {
   loadExistingIds,
   loadJson,
   saveJsonAtomic,
+  sleep,
 } from './common.mjs';
 
 const API_BASE = 'https://be.khuiai.com/api/v1';
@@ -117,7 +118,7 @@ export async function crawlKhuiai(options = {}) {
         const { json } = await fetchJsonWithRetry(
           url,
           { headers: HEADERS },
-          { label: `khuiai:characters:p${page}`, timeoutMs: 60000, maxAttempts: 6, baseBackoffMs: 2000 }
+          { label: `khuiai:characters:p${page}`, timeoutMs: 90000, maxAttempts: 8, baseBackoffMs: 3000 }
         );
         return { page, json };
       })
@@ -166,6 +167,7 @@ export async function crawlKhuiai(options = {}) {
     );
 
     if (shouldStop) break;
+    await sleep(300);
   }
 
   let creatorsCount = 0;

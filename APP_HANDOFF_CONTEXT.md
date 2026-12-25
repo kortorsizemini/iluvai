@@ -10,11 +10,11 @@
 
 | แพลตฟอร์ม | ไฟล์ข้อมูลหลัก | จำนวนรายการล่าสุด | ขนาดไฟล์ | สถานะ | ไฟล์ metadata เสริม |
 |---|---|---:|---:|---|---|
-| **Khui AI** | `d:\Test\ai-chat-scraper\data\khuiai\characters.jsonl` | **61,297** | **839.61 MB** | หยุดพักที่ `nextPage: 607` (`pagesFetched: 606`, เจอ HTTP 500/429 ชั่วคราวที่หน้า 608 — เหลืออีก ~100 หน้า) | `featured.json`, `random_today.json`, `marketing_assets.json`, `state.json` |
-| **Rubii AI** | `d:\Test\ai-chat-scraper\data\rubii\moments.jsonl` | **13,596** (บรรทัด, `13,595` unique ใน log) | **23.26 MB** | **เสร็จสมบูรณ์** (`completed: true`, `680` หน้า) | `tags.json` (245 แท็ก / 7 หมวด), `mainpage_tags.json`, `state.json` |
-| **Dokichat** | `d:\Test\ai-chat-scraper\data\dokichat\roles.jsonl` | **29,599** (unique) | **103.43 MB** | **เสร็จสมบูรณ์** (`completed: true`, `14/14` แท็บ, `1,749` หน้า) | `tabs.json` (14 แท็บ), `tag_catalog.json`, `state.json` |
+| **Khui AI** | `d:\Test\ai-chat-scraper\data\khuiai\characters.jsonl` | **70,823** (lines, `70,064` unique) | **895.30 MB** | **เสร็จสมบูรณ์** (`completed: true`, `702` หน้า) | `featured.json`, `random_today.json`, `marketing_assets.json`, `state.json` |
+| **Rubii AI** | `d:\Test\ai-chat-scraper\data\rubii\moments.jsonl` | **13,596** (lines, `13,595` unique) | **23.26 MB** | **เสร็จสมบูรณ์** (`completed: true`, `680` หน้า) | `tags.json` (245 แท็ก / 7 หมวด), `mainpage_tags.json`, `state.json` |
+| **Dokichat** | `d:\Test\ai-chat-scraper\data\dokichat\roles.jsonl` | **29,635** (lines, `29,599` unique) | **103.43 MB** | **เสร็จสมบูรณ์** (`completed: true`, `14/14` แท็บ, `1,749` หน้า) | `tabs.json` (14 แท็บ), `tag_catalog.json`, `state.json` |
 
-รวมทั้งหมดที่มีอยู่ตอนนี้: **~104,491 รายการ (~966.3 MB)**
+รวมทั้งหมด: **114,054 บรรทัด (`113,258` unique, ~1,022.0 MB ดิบ)** — ดึงครบ 100% ทั้ง 3 แพลตฟอร์มแล้ว
 
 > **คำเตือนสำคัญ**: ห้ามใช้ `fs.readFileSync` หรือโหลด `characters.jsonl` (840 MB) เข้า RAM ฝั่งเบราว์เซอร์/มือถือโดยตรง ต้องอ่านแบบ streaming (`readline`) และแปลงลง SQLite + FTS5 / DuckDB / Meilisearch หรือสร้าง index แบบตัดฟิลด์หนักออกก่อน
 

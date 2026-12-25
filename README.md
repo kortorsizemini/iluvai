@@ -10,9 +10,9 @@
 
 | แพลตฟอร์ม | จำนวนรายการ | สถานะการดึง | ไฟล์ต้นทางหลังแตกไฟล์ |
 |---|---:|---|---|
-| **Khui AI** | 61,297 | หยุดที่ `nextPage: 607` (เหลือ ~100 หน้า) | `data/khuiai/characters.jsonl` |
-| **Rubii AI** | 13,596 (13,595 unique) | เสร็จสมบูรณ์ (`680` หน้า) | `data/rubii/moments.jsonl` |
-| **Dokichat** | 29,599 unique | เสร็จสมบูรณ์ (`14/14` แท็บ) | `data/dokichat/roles.jsonl` |
+| **Khui AI** | 70,823 (`70,064` unique) | เสร็จสมบูรณ์ (`702` หน้า) | `data/khuiai/characters.jsonl` |
+| **Rubii AI** | 13,596 (`13,595` unique) | เสร็จสมบูรณ์ (`680` หน้า) | `data/rubii/moments.jsonl` |
+| **Dokichat** | 29,635 (`29,599` unique) | เสร็จสมบูรณ์ (`14/14` แท็บ, `1,749` หน้า) | `data/dokichat/roles.jsonl` |
 
 รายละเอียดขนาดไฟล์และ SHA-256 ของทุก shard อยู่ใน `data_packed/manifest.json`
 

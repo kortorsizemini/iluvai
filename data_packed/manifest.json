@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-25T17:52:04.402Z",
+  "generatedAt": "2026-12-25T18:33:54.512Z",
   "maxShardBytes": 47185920,
   "batchLines": 250,
   "compression": "gzip-level-9-multimember",
   "datasets": {
     "khuiai": {
       "source": "data/khuiai/characters.jsonl",
-      "rawBytes": 880396285,
-      "totalRecords": 61297,
-      "totalCompressedBytes": 164492405,
+      "rawBytes": 938794298,
+      "totalRecords": 70823,
+      "totalCompressedBytes": 173849512,
       "shards": [
         {
           "file": "data_packed/khuiai/characters.part-001.jsonl.gz",
@@ -30,9 +30,9 @@
         },
         {
           "file": "data_packed/khuiai/characters.part-004.jsonl.gz",
-          "records": 17547,
-          "bytes": 24694152,
-          "sha256": "d1f68ecf6afd80dfd23842b6999f2e023a706812fb60832c29595e1521901b3b"
+          "records": 27073,
+          "bytes": 34051259,
+          "sha256": "58c0b224a4bfeab8cbade730f88b69c66ae5e8cd1d05975dd698bd3d0b0d21f5"
         }
       ]
     },
