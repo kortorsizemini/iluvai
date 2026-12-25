@@ -1,0 +1,68 @@
+{
+  "generatedAt": "2026-12-25T17:52:04.402Z",
+  "maxShardBytes": 47185920,
+  "batchLines": 250,
+  "compression": "gzip-level-9-multimember",
+  "datasets": {
+    "khuiai": {
+      "source": "data/khuiai/characters.jsonl",
+      "rawBytes": 880396285,
+      "totalRecords": 61297,
+      "totalCompressedBytes": 164492405,
+      "shards": [
+        {
+          "file": "data_packed/khuiai/characters.part-001.jsonl.gz",
+          "records": 8500,
+          "bytes": 46162697,
+          "sha256": "fa9e5d825eff069f980f898ffd80aac128a3e0662f3c8b62f58f96d7faf17dec"
+        },
+        {
+          "file": "data_packed/khuiai/characters.part-002.jsonl.gz",
+          "records": 13250,
+          "bytes": 46739825,
+          "sha256": "d298aa2c814c72dffdf3492a242297d3f658367e8956d0a72e8fc21f3808fcca"
+        },
+        {
+          "file": "data_packed/khuiai/characters.part-003.jsonl.gz",
+          "records": 22000,
+          "bytes": 46895731,
+          "sha256": "7e6045ebb128b06c224131ac5ba73ca5a1044861a7fe6f168a86cacec53d4b00"
+        },
+        {
+          "file": "data_packed/khuiai/characters.part-004.jsonl.gz",
+          "records": 17547,
+          "bytes": 24694152,
+          "sha256": "d1f68ecf6afd80dfd23842b6999f2e023a706812fb60832c29595e1521901b3b"
+        }
+      ]
+    },
+    "rubii": {
+      "source": "data/rubii/moments.jsonl",
+      "rawBytes": 24388803,
+      "totalRecords": 13596,
+      "totalCompressedBytes": 6061226,
+      "shards": [
+        {
+          "file": "data_packed/rubii/moments.part-001.jsonl.gz",
+          "records": 13596,
+          "bytes": 6061226,
+          "sha256": "04dc062f39527286ec98e439ced1ca6cc628081c21e9d809f7e44bcb1f6e3a12"
+        }
+      ]
+    },
+    "dokichat": {
+      "source": "data/dokichat/roles.jsonl",
+      "rawBytes": 108451327,
+      "totalRecords": 29635,
+      "totalCompressedBytes": 24084208,
+      "shards": [
+        {
+          "file": "data_packed/dokichat/roles.part-001.jsonl.gz",
+          "records": 29635,
+          "bytes": 24084208,
+          "sha256": "6b277a39f64b874659c48c05681d596b254346e50bdb14f7df216b29d11384ea"
+        }
+      ]
+    }
+  }
+}
